@@ -1,0 +1,1 @@
+import{a,i,t}from"./MapTiles-Ddgkc5YT.js";import{t as r}from"./Popup-CiXYvyrx.js";import{v as n}from"./index-UhQBYVJX.js";var e=n();function o({lat:n,lng:o,zoom:s,name:c}){return e.jsxs(a,{center:[n,o],zoom:s||14,className:`h-full w-full`,children:[e.jsx(t,{}),e.jsx(i,{position:[n,o],children:e.jsx(r,{children:c})})]})}export{o as default};

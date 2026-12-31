@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Circular background -->
+  <circle cx="128" cy="128" r="128" fill="#26A69A"/>
+
+  <!-- Long shadow -->
+  <clipPath id="clip">
+    <circle cx="128" cy="128" r="128"/>
+  </clipPath>
+  <path d="M70 80 L260 270 L260 300 L186 300 L186 210 L70 210 Z" fill="rgba(0,0,0,0.1)" clip-path="url(#clip)"/>
+
+  <!-- Photo tile: top-left -->
+  <rect x="58" y="68" width="56" height="56" rx="6" fill="#FFFFFF"/>
+  <!-- Photo tile: top-right -->
+  <rect x="122" y="68" width="56" height="56" rx="6" fill="#ECEFF1"/>
+  <!-- Photo tile: bottom-left -->
+  <rect x="58" y="132" width="56" height="56" rx="6" fill="#ECEFF1"/>
+  <!-- Photo tile: bottom-right -->
+  <rect x="122" y="132" width="56" height="56" rx="6" fill="#FFFFFF"/>
+
+  <!-- Person silhouettes in each tile -->
+  <!-- Top-left person -->
+  <circle cx="86" cy="88" r="9" fill="#B0BEC5"/>
+  <ellipse cx="86" cy="114" rx="16" ry="11" fill="#B0BEC5"/>
+
+  <!-- Top-right person -->
+  <circle cx="150" cy="88" r="9" fill="#90A4AE"/>
+  <ellipse cx="150" cy="114" rx="16" ry="11" fill="#90A4AE"/>
+
+  <!-- Bottom-left person -->
+  <circle cx="86" cy="152" r="9" fill="#90A4AE"/>
+  <ellipse cx="86" cy="178" rx="16" ry="11" fill="#90A4AE"/>
+
+  <!-- Bottom-right person -->
+  <circle cx="150" cy="152" r="9" fill="#B0BEC5"/>
+  <ellipse cx="150" cy="178" rx="16" ry="11" fill="#B0BEC5"/>
+
+  <!-- Camera icon (bottom-right corner) -->
+  <rect x="170" y="185" width="30" height="24" rx="4" fill="rgba(255,255,255,0.9)"/>
+  <rect x="178" y="182" width="12" height="5" rx="2" fill="rgba(255,255,255,0.9)"/>
+  <circle cx="185" cy="198" r="7" fill="#26A69A"/>
+  <circle cx="185" cy="198" r="4" fill="#1B7D74"/>
+</svg>
